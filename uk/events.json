@@ -1622,5 +1622,32 @@
       "children": "£1.00",
       "family": ""
     }
+  },
+  {
+    "name": "York Model Railway Show 2027",
+    "organizer": "York Model Railway Show",
+    "startDate": "2027-03-27",
+    "endDate": "2027-03-29",
+    "venue": "Knavesmire Stand, York Racecourse",
+    "address": "Racecourse Road, York, YO23 1EX",
+    "county": "North Yorkshire",
+    "layouts": "35",
+    "traders": "40+",
+    "features": [
+      "Layouts",
+      "Traders",
+      "Demonstrations",
+      "Societies"
+    ],
+    "amenities": [],
+    "specialFeatures": [],
+    "description": "The 62nd York Model Railway Show, held over Easter weekend at the Knavesmire Stand, York Racecourse. Around 35 layouts and over 40 traders, plus demonstrators and societies.",
+    "latLng": "53.9405, -1.0915",
+    "url": "https://www.yorkshow.org.uk",
+    "entry": {
+      "adult": "£17.00",
+      "children": "£2.50",
+      "family": "£36.00"
+    }
   }
 ]
