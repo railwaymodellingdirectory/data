@@ -20,6 +20,8 @@
     ],
     "transport": "Free heritage bus service between college and Eastleigh/Southampton Airport Parkway stations approximately every half hour from 9:30am",
     "description": "Barton Peveril College is about 1 1/2 miles from M3 Junc 13 or M27 Junc 5 and will be AA signed from shortly after the junctions. Eastleigh and Southampton Airport Parkway stations are both about 25 mins walk.",
+    "latLng": "50.96059, -1.36232",
+    "url": "https://www.southamptonmodelrailwaysociety.co.uk",
     "entry": {
       "adult": null,
       "children": null,
@@ -33,12 +35,15 @@
     "endDate": "2023-01-29",
     "venue": "The Linthouse Building, Scottish Maritime Museum",
     "address": "Irvine, Ayrshire",
+    "county": "Ayrshire",
     "amenities": [
       "Wheelchair Accessible",
       "Free Parking",
       "Refreshments"
     ],
     "description": "After a very successful Exhibition in the Scottish Maritime Museum in 2022 it has been agreed that there will be an Exhibition in 2023.",
+    "latLng": "55.60921, -4.67814",
+    "url": "https://www.kilmarnockmrc.com/Club-Exhibitions/",
     "entry": {
       "adult": null,
       "children": null,
@@ -52,6 +57,7 @@
     "endDate": "2023-01-29",
     "venue": "Leisure Centre",
     "address": "Burton Road, Kendal, Cumbria",
+    "county": "Cumbria",
     "layouts": 12,
     "traders": 14,
     "features": [
@@ -64,6 +70,8 @@
       "Refreshments"
     ],
     "description": "Annual exhibition celebrating 60 years since the founding of Kendal Model Railway Club",
+    "latLng": "54.31405, -2.73816",
+    "url": "https://www.kendalmrc.org/",
     "entry": {
       "adult": null,
       "children": null,
@@ -77,6 +85,7 @@
     "endDate": "2023-01-29",
     "venue": "The Longfield Academy",
     "address": "Main Road (B260), Longfield, Kent",
+    "county": "Kent",
     "layouts": "30+",
     "traders": "40+",
     "features": [
@@ -89,6 +98,8 @@
       "Refreshments"
     ],
     "description": "The Erith Model Railway Society's January Exhibition, one of South East England's largest shows (And probably Kent's largest by stand numbers), will return to the Longfield Academy for our 6th show there (And our first since 2020). The show will continue to encompass at least 30 layouts, extensive trade and society support, demonstrators, static exhibits and charity raffle, making nearly 90 stands in total.",
+    "latLng": "51.39742, 0.30656",
+    "url": "https://www.ukmodelshops.co.uk/erithmrs/exhibit_january.html",
     "entry": {
       "adult": null,
       "children": null,
@@ -1588,7 +1599,7 @@
       "ABC gears Demo"
     ],
     "description": "The Two Day Exhibition of the South Coast Model Railway Club at the Arnewood School, New Milton, Hampshire. Taking place over the weekend of 25th & 26th of July 2026.",
-    "latLng": "",
+    "latLng": "50.75171, -1.66428",
     "url": "https://www.southcoastmodelrailwayclub.co.uk/exhibition/july-2026/",
     "entry": {
       "adult": "£8.00",
