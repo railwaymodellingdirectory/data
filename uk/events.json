@@ -1622,5 +1622,32 @@
       "children": "£1.00",
       "family": ""
     }
+  },
+  {
+    "name": "Model Rail Scotland 2027",
+    "organizer": "Association of Model Railway Societies in Scotland (AMRSS Ltd)",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-28",
+    "venue": "Scottish Event Campus (SEC), Hall 3",
+    "address": "Exhibition Way, Glasgow, G3 8YW",
+    "county": "Glasgow",
+    "layouts": "50+",
+    "traders": "130+",
+    "features": [
+      "Layouts",
+      "Traders",
+      "Demonstrations",
+      "Societies"
+    ],
+    "amenities": [],
+    "specialFeatures": [],
+    "description": "Scotland's premier model railway exhibition, organised by the Association of Model Railway Societies in Scotland. Over 50 layouts and 130 exhibitor stands at the SEC, Glasgow.",
+    "latLng": "55.86149, -4.28344",
+    "url": "https://www.modelrail-scotland.co.uk",
+    "entry": {
+      "adult": "£19.00",
+      "children": "£6.00",
+      "family": "£40.00"
+    }
   }
 ]
