@@ -1622,5 +1622,34 @@
       "children": "£1.00",
       "family": ""
     }
+  },
+  {
+    "name": "Warley at Statfold 2027",
+    "organizer": "Warley Model Railway Club",
+    "startDate": "2027-10-09",
+    "endDate": "2027-10-10",
+    "venue": "Statfold Country Park",
+    "address": "Ashby Road, Tamworth, B79 0BU",
+    "county": "Staffordshire",
+    "layouts": "30",
+    "traders": "",
+    "features": [
+      "Layouts",
+      "Traders",
+      "Demonstrations",
+      "Societies"
+    ],
+    "amenities": [
+      "Free Parking"
+    ],
+    "specialFeatures": [],
+    "description": "Warley Model Railway Club's annual exhibition at Statfold Country Park. Admission covers the exhibition across three halls, the Statfold Narrow Gauge Museum, unlimited steam train rides on the park railways and the National Fairground Museum.",
+    "latLng": "52.65718, -1.64818",
+    "url": "https://warley.railhub.uk/thewarleyshow",
+    "entry": {
+      "adult": "",
+      "children": "",
+      "family": ""
+    }
   }
 ]
