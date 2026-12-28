@@ -1710,5 +1710,35 @@
       "children": "£6.00",
       "family": "£40.00"
     }
+  },
+  {
+    "name": "The London Festival of Railway Modelling 2027",
+    "organizer": "World of Railways",
+    "startDate": "2027-03-20",
+    "endDate": "2027-03-21",
+    "venue": "Alexandra Palace",
+    "address": "Alexandra Palace Way, London, N22 7AY",
+    "county": "Greater London",
+    "layouts": "40+",
+    "traders": "90+",
+    "features": [
+      "Layouts",
+      "Traders",
+      "Demonstrations",
+      "Clubs & Societies"
+    ],
+    "amenities": [
+      "Free Parking",
+      "Wheelchair Accessible"
+    ],
+    "specialFeatures": [],
+    "description": "The London Festival of Railway Modelling at Alexandra Palace, organised by World of Railways in association with The Model Railway Club. Over 40 layouts and 90+ traders.",
+    "latLng": "51.59426, -0.12957",
+    "url": "https://www.world-of-railways.co.uk/information/the-london-festival-of-railway-modelling",
+    "entry": {
+      "adult": "£19.00",
+      "children": "£8.00",
+      "family": "£46.00"
+    }
   }
 ]
