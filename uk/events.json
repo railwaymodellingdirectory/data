@@ -1622,5 +1622,33 @@
       "children": "£1.00",
       "family": ""
     }
+  },
+  {
+    "name": "Model World LIVE 2027",
+    "organizer": "Key Publishing",
+    "startDate": "2027-04-24",
+    "endDate": "2027-04-25",
+    "venue": "National Exhibition Centre, Hall 9",
+    "address": "Birmingham, B40 1NT",
+    "county": "West Midlands",
+    "layouts": "",
+    "traders": "180+",
+    "features": [
+      "Layouts",
+      "Traders",
+      "Demonstrations"
+    ],
+    "amenities": [
+      "Wheelchair Accessible"
+    ],
+    "specialFeatures": [],
+    "description": "Key Publishing's Model World LIVE national modelling exhibition at the NEC, bringing together model railways, scale modelling and radio control with over 180 stands.",
+    "latLng": "52.45606, -1.71883",
+    "url": "https://www.keymodelworld.com/modelworldlive",
+    "entry": {
+      "adult": "£25.00",
+      "children": "Free",
+      "family": "Children under 16 free with a paying adult"
+    }
   }
 ]
