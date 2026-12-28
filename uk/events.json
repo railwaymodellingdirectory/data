@@ -1622,5 +1622,35 @@
       "children": "£1.00",
       "family": ""
     }
+  },
+  {
+    "name": "The Festival of British Railway Modelling 2027",
+    "organizer": "World of Railways",
+    "startDate": "2027-02-13",
+    "endDate": "2027-02-14",
+    "venue": "Doncaster Racecourse",
+    "address": "Leger Way, Doncaster, DN2 6BB",
+    "county": "South Yorkshire",
+    "layouts": "30+",
+    "traders": "60+",
+    "features": [
+      "Layouts",
+      "Traders",
+      "Clubs & Societies",
+      "Demonstrations"
+    ],
+    "amenities": [
+      "Free Parking",
+      "Wheelchair Accessible"
+    ],
+    "specialFeatures": [],
+    "description": "30th anniversary edition of the Festival of British Railway Modelling, organised by World of Railways in association with Doncaster Model Railway Club. Over 30 layouts and 60+ traders across three floors at Doncaster Racecourse.",
+    "latLng": "53.52146, -1.10369",
+    "url": "https://www.world-of-railways.co.uk/information/the-festival-of-british-railway-modelling",
+    "entry": {
+      "adult": "£17.00",
+      "children": "£7.00",
+      "family": "£40.00"
+    }
   }
 ]
