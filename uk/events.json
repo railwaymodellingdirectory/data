@@ -1622,5 +1622,36 @@
       "children": "£1.00",
       "family": ""
     }
+  },
+  {
+    "name": "Southampton Model Railway Exhibition 2027",
+    "organizer": "Southampton Model Railway Society",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31",
+    "venue": "Barton Peveril College",
+    "address": "Chestnut Avenue, Eastleigh, SO50 5ZA",
+    "county": "Hampshire",
+    "layouts": "20+",
+    "traders": "",
+    "features": [
+      "Layouts",
+      "Traders",
+      "Demonstrators",
+      "Test Track",
+      "Societies",
+      "Children's Zone"
+    ],
+    "amenities": [
+      "Refreshments"
+    ],
+    "specialFeatures": [],
+    "description": "Annual exhibition organised by Southampton Model Railway Society. Over 20 layouts, traders, demonstrators, multi-gauge test track, specialist societies and children's zone. Free heritage bus service from Eastleigh and Southampton Airport Parkway stations.",
+    "latLng": "50.96059, -1.36232",
+    "url": "https://www.southamptonmodelrailwaysociety.co.uk",
+    "entry": {
+      "adult": "£10.00",
+      "children": "Free",
+      "family": "Accompanied children under 16: Free"
+    }
   }
 ]
