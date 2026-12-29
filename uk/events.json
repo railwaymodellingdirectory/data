@@ -1835,5 +1835,35 @@
       "children": "",
       "family": ""
     }
+  },
+  {
+    "name": "Tenterden Model Railway Exhibition 2027",
+    "organizer": "South East Model Railway Collective",
+    "startDate": "2027-02-13",
+    "endDate": "2027-02-14",
+    "venue": "Homewood School",
+    "address": "Ashford Road, Tenterden, Kent, TN30 6LT",
+    "county": "Kent",
+    "layouts": "",
+    "traders": "",
+    "features": [
+      "Layouts",
+      "Traders",
+      "Demonstrations",
+      "Societies"
+    ],
+    "amenities": [
+      "Free Parking",
+      "Wheelchair Accessible"
+    ],
+    "specialFeatures": [],
+    "description": "Annual Tenterden Model Railway Exhibition at Homewood School, now organised by the South East Model Railway Collective (SEMRC). Two halls of layouts across multiple gauges and eras, with specialist traders, railway societies and modelling demonstrations.",
+    "latLng": "51.07633, 0.69423",
+    "url": "",
+    "entry": {
+      "adult": "£8.00",
+      "children": "Free",
+      "family": "Accompanied children under 16: Free"
+    }
   }
 ]
